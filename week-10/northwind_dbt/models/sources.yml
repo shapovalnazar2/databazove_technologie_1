@@ -1,0 +1,15 @@
+version: 2
+
+sources:
+  - name: bronze
+    schema: bronze
+    description: "Northwind CSV zdroje nacitane do PostgreSQL."
+    tables:
+      - name: categories
+      - name: suppliers
+      - name: shippers
+      - name: products
+      - name: employees
+      - name: customers
+      - name: orders
+      - name: orderdetails

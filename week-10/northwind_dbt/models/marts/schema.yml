@@ -1,0 +1,28 @@
+version: 2
+models:
+  - name: dim_product
+    columns:
+      - name: iddim_product
+        tests: [not_null, unique]
+  - name: dim_customer
+    columns:
+      - name: idtable1
+        tests: [not_null, unique]
+  - name: dim_employee
+    columns:
+      - name: iddim_employee
+        tests: [not_null, unique]
+  - name: dim_shipper
+    columns:
+      - name: iddim_shipper
+        tests: [not_null, unique]
+  - name: dim_date
+    columns:
+      - name: iddim_date
+        tests: [not_null, unique]
+  - name: fact_orders
+    columns:
+      - name: idfact_orders
+        tests: [not_null, unique]
+      - name: order_detail_id
+        tests: [not_null, unique]
