@@ -1,0 +1,12 @@
+amazonbooks:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: localhost
+      user: YOUR_POSTGRES_USER
+      password: YOUR_POSTGRES_PASSWORD
+      port: 5432
+      dbname: amazonbooks
+      schema: analytics
+      threads: 4

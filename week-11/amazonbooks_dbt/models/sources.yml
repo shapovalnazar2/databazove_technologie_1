@@ -1,0 +1,27 @@
+version: 2
+
+sources:
+  - name: bronze
+    schema: bronze
+    description: "Zdrojove tabulky nacitane z CSV do PostgreSQL Bronze vrstvy."
+    tables:
+      - name: books
+        columns:
+          - name: isbn
+            tests: [not_null]
+      - name: education_levels
+        columns:
+          - name: education_id
+            tests: [not_null, unique]
+      - name: occupations
+        columns:
+          - name: occupation_id
+            tests: [not_null, unique]
+      - name: users
+        columns:
+          - name: user_id
+            tests: [not_null, unique]
+      - name: ratings
+        columns:
+          - name: rating_id
+            tests: [not_null, unique]
